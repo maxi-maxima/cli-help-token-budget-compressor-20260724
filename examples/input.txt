@@ -1,0 +1,3 @@
+Usage: deploy [options]
+  --target ENV   choose target
+  --force        overwrite remote files
